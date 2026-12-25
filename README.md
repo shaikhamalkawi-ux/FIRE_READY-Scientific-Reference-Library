@@ -4,6 +4,16 @@ Published research on wildfire monitoring, wildfire risk and the wildland–urba
 
 Use the article's original DOI when citing it. When using a copy with different pagination, cite the PDF page and its section or table. Links do not change copyright, license, or publisher access conditions.
 
+## Download PDF copies directly from GitHub
+
+The following files are mirrored without modification under their original CC BY 4.0 terms (see each article or supplement for copyright and third-party exceptions). For other papers, use the original-source PDF or publisher links below.
+
+- [06_Jain.pdf](pdfs/06_Jain.pdf) — unmodified PDF; use cited DOI and original license.
+- [07_Chen_GFED.pdf](pdfs/07_Chen_GFED.pdf) — unmodified PDF; use cited DOI and original license.
+- [07_Chen_GFED_supplement.pdf](pdfs/07_Chen_GFED_supplement.pdf) — unmodified PDF; use cited DOI and original license.
+- [08_Zhu.pdf](pdfs/08_Zhu.pdf) — unmodified PDF; use cited DOI and original license.
+- [08_Zhu_supplement.pdf](pdfs/08_Zhu_supplement.pdf) — unmodified PDF; use cited DOI and original license.
+
 ## Articles
 
 | Article | DOI / publisher record | Direct PDF or access route | Supplementary materials |
@@ -20,4 +30,4 @@ Use the article's original DOI when citing it. When using a copy with different 
 
 ## Rights and access
 
-The articles and any supplements remain copyrighted and/or licensed by their respective authors and publishers. Links are presented for scholarly reference; the library does not grant any new license. Access to certain publisher files may require institutional credentials or permission. Do not redistribute restricted files without the appropriate rights. No unpublished study materials, individual assessments, author conclusions from an unpublished study, or private data are part of this library.
+The articles and any supplements remain copyrighted and/or licensed by their respective authors and publishers. Links are presented for scholarly reference. Mirrored CC BY 4.0 files retain their original notices; no new license is granted over third-party materials. Access to certain publisher files may require institutional credentials or permission. Do not redistribute restricted files without the appropriate rights. No unpublished study materials, individual assessments, author conclusions from an unpublished study, or private data are part of this library.
