@@ -1,4 +1,4 @@
-# FIRE_READY — Scientific Reference Library
+# FIRE_READY — Scientific Reference Library for Professor Mohammad Alsahli
 
 Published research on wildfire monitoring, wildfire risk and the wildland–urban interface. This library provides a single convenient index to original publisher records and available PDF copies from official or academic sources.
 
